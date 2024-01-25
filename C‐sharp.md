@@ -18,7 +18,8 @@ Kun luokkaan tai ylipäänsä C#-ohjelmaan määritellään ominaisuuksia ne ova
 
 | Englanti | Suomi | Käyttötarkoitus |
 |---|---|---|
-int (integer) | kokonaisluku | Numerot ilman desimaaliosaa, esim. 5
+int (integer) | kokonaisluku (32 bittiä, mukana etumerkki) | Numerot ilman desimaaliosaa, esim. 5
+long | kokonaisluku (64 bittiä, mukana etumerkki) | Pitkät numerot lol 
 char (character) | kirjain | Yksittäinen merkki, esim "K", huomaa kirjoitusasun lainusmerkit
 string | merkkijono | Useammasta kirjaimesta koostuva teksti, esim. "Mika", voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim 'Ulla "Kyylä" Taalasmaa'yms
 bool (boolean) | totuusarvo | Boolen algebran totuusarvot tosi (true), epätosi (false). Muista pienellä!
@@ -26,7 +27,7 @@ decimal | desimaaliluku | suurin numeerinen tarkkuus max 29 numeroa
 float | perustarkkuuden liukuluku | tarkkuus max 9 numeroa
 double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
 
-> :bulb: 
+> :bulb: Kokonaislukuja on useita. Jos haluaa pelkästään positiivisia lukuja, voi lisätä tietotyypin eteen u-kirjaimen (unsigned, etumerkitön). Tämän eteen voi vielä lisätä n-kirjaimen (native), jolloin saadaan käyttöjärjestelmän maksimi.
 
 
 
